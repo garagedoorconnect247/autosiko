@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>אוטו סיקו | רכבים חדשים ויד שנייה בראשון לציון</title>
+<meta name="description" content="אוטו סיקו – סוכנות רכב בראשון לציון. רכבי יוקרה חדשים ורכבי יד שנייה עם אחריות, מימון וטרייד אין.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#05080f;--ink2:#0e1626;--gold:#0ea5e9;--gold2:#0284c7;--bg:#f4f7fa;--card:#fff;--txt:#0b1220;--mut:#5b6677;--line:#dde4ec;--wa:#1fa855;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Noto Sans Hebrew',Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;right:-999px;top:0;background:var(--gold);color:#000;padding:10px 16px;z-index:99;font-weight:700}
+.skip:focus{right:8px;top:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.bar{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.25rem;letter-spacing:-.3px}
+.logo i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-style:normal;font-weight:900}
+.logo small{display:block;font-size:.72rem;font-weight:500;color:#b5b8be;letter-spacing:0}
+nav{margin-inline-start:auto;display:flex;gap:4px}
+nav a{text-decoration:none;padding:8px 12px;border-radius:9px;font-weight:500;color:#dcdde0}
+nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .12s,filter .12s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.gold{background:var(--gold);color:#fff}
+.wa{background:var(--wa);color:#fff}
+.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+.dark{background:var(--ink);color:#fff}
+.hero{background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 26px),linear-gradient(160deg,var(--ink),var(--ink2));color:#fff;padding:70px 0 100px;text-align:center;border-bottom:5px solid var(--gold)}.hero p{margin-inline:auto}.hero .cta{justify-content:center}
+.hero h1{font-size:clamp(2rem,5.2vw,3.5rem);line-height:1.1;margin:0 0 14px;font-weight:900;letter-spacing:-1px}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:1.15rem;color:#cfd1d5;max-width:620px;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-block;background:var(--gold);color:#fff;border:0;padding:5px 14px;border-radius:99px;font-weight:700;font-size:.9rem;margin-bottom:16px}
+.stats{margin-top:-52px;position:relative;z-index:2}
+.stats .g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--card);border-radius:var(--r);padding:18px;text-align:center;box-shadow:0 8px 26px rgba(18,20,23,.1)}
+.stat b{display:block;font-size:1.5rem;font-weight:900;color:var(--ink)}
+.stat span{color:var(--mut);font-size:.92rem}
+section{padding:56px 0}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0 0 6px;font-weight:900;color:var(--ink);letter-spacing:-.5px}
+.sub{color:var(--mut);margin:0 0 24px}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;background:var(--card);padding:14px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:22px}
+.filters input,.filters select,.calc input,.calc select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--txt)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,20,23,.13)}
+.ph{aspect-ratio:4/3;background:#e4e1dc;position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:10px;right:10px;background:var(--gold);color:#fff;font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:8px}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{margin:0;font-size:1.12rem;font-weight:700;color:var(--ink)}
+.cb .sm{color:var(--mut);font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{background:#f0eeea;border-radius:5px;padding:3px 9px;font-size:.82rem;color:#3a3d44}
+.price{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:1.3rem;color:var(--ink)}
+.price em{font-style:normal;font-size:.85rem;font-weight:700;color:var(--gold2)}
+.none{grid-column:1/-1;text-align:center;color:var(--mut);padding:40px}
+.why{background:#fff}
+.why .g{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.box{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--bg)}
+.box .ic{width:46px;height:46px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:1.4rem;margin-bottom:12px}
+.box h3{margin:0 0 4px;font-size:1.1rem;color:var(--ink)}
+.box p{margin:0;color:var(--mut);font-size:.95rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.calc{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px}
+.calc h2{color:#fff}
+.calc label{display:block;font-size:.9rem;color:#c4c6cb;margin:12px 0 5px}
+.res{margin-top:18px;background:rgba(255,255,255,.08);border-radius:12px;padding:16px;text-align:center}
+.res b{display:block;font-size:2rem;color:#ff7b84;font-weight:900}
+.res small{color:#b5b8be}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+.info dt{font-weight:700;color:var(--ink)}
+.info dd{margin:0;color:#3a3d44}
+footer{background:var(--ink);color:#b5b8be;padding:30px 0 90px;font-size:.92rem}
+footer .f{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer button{background:none;border:0;color:#dcdde0;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+.float{position:fixed;bottom:16px;left:16px;z-index:30;display:flex;gap:10px}
+.float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+/* car page */
+#detail{display:none;padding:26px 0 60px}
+body.d #home{display:none}
+body.d #detail{display:block}
+.back{background:none;border:0;font:inherit;color:var(--ink);font-weight:700;cursor:pointer;padding:8px 0;margin-bottom:10px}
+.dg{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start}
+.main{aspect-ratio:4/3;background:#e4e1dc;border-radius:var(--r);overflow:hidden}
+.main img{width:100%;height:100%;object-fit:cover}
+.th{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px}
+.th button{padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;aspect-ratio:4/3;background:#e4e1dc}
+.th button[aria-current=true]{border-color:var(--gold)}
+.th img{width:100%;height:100%;object-fit:cover}
+.dp{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.dp h1{margin:0;font-size:1.8rem;font-weight:900;color:var(--ink);line-height:1.2}
+.dp .big{font-size:2.2rem;font-weight:900;color:var(--ink);margin:12px 0 4px}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.specs div{background:var(--bg);border-radius:10px;padding:9px 12px}
+.specs span{display:block;font-size:.8rem;color:var(--mut)}
+.specs b{color:var(--ink)}
+.dp .cta .btn{flex:1}
+.note{font-size:.85rem;color:var(--mut);margin-top:12px}
+dialog{border:0;border-radius:var(--r);max-width:560px;padding:26px;font:inherit;color:var(--txt)}
+dialog::backdrop{background:rgba(18,20,23,.6)}
+@media(max-width:860px){nav{display:none}.stats .g,.why .g{grid-template-columns:1fr 1fr}.two,.dg{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}.bar .btn{margin-inline-start:auto;padding:10px 12px;font-size:.9rem}.logo{font-size:1.05rem}.hero{padding:44px 0 84px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero{background:radial-gradient(900px 400px at 15% 0%,#0c4a6e 0%,transparent 60%),#05080f!important;border-bottom:0!important}.hero h1{font-weight:900}.hero h1 span{background:linear-gradient(90deg,#38bdf8,#e0f2fe);-webkit-background-clip:text;background-clip:text;color:transparent}.pill{background:rgba(56,189,248,.12)!important;color:#7dd3fc!important;border:1px solid rgba(56,189,248,.4)!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#stock">דלג לרכבים</a>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#" aria-label="אוטו סיקו – לדף הבית"><i>S</i><span>אוטו סיקו<small>סוכנות רכב · ראשון לציון</small></span></a>
+  <nav aria-label="ניווט ראשי">
+   <a href="#stock">הרכבים שלנו</a><a href="#why">למה אצלנו</a><a href="#finance">מימון</a><a href="#contact">צור קשר</a>
+  </nav>
+  <a class="btn gold" href="tel:0554319706">📞 055-4319706</a>
+ </div>
+</header>
+
+<main id="home">
+<div class="hero">
+ <div class="wrap">
+  <span class="pill">ראשון לציון · חדשים ויד שנייה</span>
+  <h1>מרכב משפחתי<br><span>ועד M5 חדש.</span></h1>
+  <p>אוטו סיקו בראשון לציון: רכבי יוקרה חדשים 0 ק״מ ורכבי יד שנייה, עם אחריות, אפשרויות מימון וטרייד אין.</p>
+  <div class="cta">
+   <a class="btn gold" href="#stock">לכל הרכבים במלאי</a>
+   <a class="btn wa" data-wa="היי, הגעתי מהאתר ואשמח לפרטים על רכב">💬 שלחו וואטסאפ</a>
+   <a class="btn ghost" href="tel:0554319706">התקשרו עכשיו</a>
+  </div>
+ </div>
+</div>
+
+<div class="stats"><div class="wrap g">
+ <div class="stat"><b id="sCount">14</b><span>רכבים במלאי</span></div>
+ <div class="stat"><b id="sRange">–</b><span>טווח מחירים</span></div>
+ <div class="stat"><b>אחריות</b><span>עד שנה, ברוב הרכבים</span></div>
+ <div class="stat"><b>מימון</b><span>תשלומים נוחים</span></div>
+</div></div>
+
+<section id="stock"><div class="wrap">
+ <h2>הרכבים שלנו</h2>
+ <p class="sub">כל הרכבים במגרש. לחצו על רכב לתמונות ולפרטים מלאים.</p>
+ <div class="filters">
+  <input id="q" type="search" placeholder="חיפוש: יצרן, דגם, שנה…" aria-label="חיפוש רכב">
+  <select id="fm" aria-label="יצרן"><option value="">כל היצרנים</option></select>
+  <select id="fp" aria-label="מחיר"><option value="">כל המחירים</option><option value="50000">עד 50,000 ₪</option><option value="70000">עד 70,000 ₪</option><option value="100000">עד 100,000 ₪</option></select>
+  <select id="fs" aria-label="מיון"><option value="">מיון: חדש במלאי</option><option value="pa">מחיר: מהזול ליקר</option><option value="pd">מחיר: מהיקר לזול</option><option value="y">שנה: חדש לישן</option><option value="k">ק״מ: נמוך לגבוה</option></select>
+ </div>
+ <div class="grid" id="grid" aria-live="polite"></div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+ <h2>למה לקנות אצלנו</h2>
+ <p class="sub">הרכבים נמכרים עם התחייבות מלאה בבדיקה.</p>
+ <div class="g">
+  <div class="box"><div class="ic">🛡️</div><h3>אחריות</h3><p>ברוב הרכבים: אחריות על שלדה, מנוע וגיר, עד 12 חודשים. ברכבים חדשים – אחריות יבואן.</p></div>
+  <div class="box"><div class="ic">🔍</div><h3>התחייבות בבדיקה</h3><p>הרכבים נמכרים עם התחייבות מלאה בבדיקה.</p></div>
+  <div class="box"><div class="ic">✨</div><h3>חדשים 0 ק״מ</h3><p>רכבי יוקרה חדשים – הרוכש נרשם יד ראשונה.</p></div>
+  <div class="box"><div class="ic">💳</div><h3>מימון וטרייד אין</h3><p>אפשרויות מימון, וגם טרייד אין על הרכב הישן.</p></div>
+ </div>
+</div></section>
+
+<section id="finance"><div class="wrap two">
+ <div class="calc">
+  <h2>מחשבון מימון</h2>
+  <label for="cP">מחיר הרכב (₪)</label><input id="cP" type="number" inputmode="numeric" value="85000" min="0" step="1000">
+  <label for="cD">מקדמה (₪)</label><input id="cD" type="number" inputmode="numeric" value="20000" min="0" step="1000">
+  <label for="cM">מספר תשלומים</label><select id="cM"><option>24</option><option>36</option><option selected>48</option><option>60</option><option>72</option></select>
+  <div class="res"><small>החזר חודשי משוער</small><b id="cR">–</b><small>חישוב להמחשה בלבד, לפי ריבית שנתית של 8%. התנאים הסופיים נקבעים מול גוף המימון.</small></div>
+ </div>
+ <div class="info" id="contact">
+  <h2>בואו לבקר</h2>
+  <p class="sub">הרכבים נמצאים בראשון לציון. התקשרו לתאם.</p>
+  <dl>
+   <dt>כתובת</dt><dd>ראשון לציון</dd>
+   <dt>טלפון</dt><dd><a href="tel:0554319706">055-4319706</a></dd>
+  </dl>
+  <div class="cta" style="margin-top:20px">
+   <a class="btn wa" data-wa="היי, אשמח לתאם הגעה למגרש">💬 וואטסאפ</a>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<main id="detail"><div class="wrap">
+ <button class="back" id="back">→ חזרה לכל הרכבים</button>
+ <div class="dg" id="dbody"></div>
+</div></main>
+
+<footer><div class="wrap f">
+ <span>© <span id="yr"></span> אוטו סיקו · ראשון לציון</span>
+ <span><button id="accBtn">הצהרת נגישות</button> · <button id="prvBtn">פרטיות</button></span>
+</div></footer>
+
+<div class="float">
+ <a class="wa" data-wa="היי, הגעתי מהאתר ואשמח לפרטים" aria-label="וואטסאפ">💬</a>
+ <a class="gold" href="tel:0554319706" aria-label="חיוג למגרש">📞</a>
+</div>
+
+<dialog id="acc"><h2>הצהרת נגישות</h2><p>אנחנו רוצים שכל אחד יוכל להשתמש באתר בנוחות. האתר נבנה לפי תקן ישראלי 5568 ברמה AA: ניווט מלא במקלדת, תיאור לתמונות, ניגודיות צבעים והתאמה לנייד ולקוראי מסך.</p><p>נתקלתם בבעיה? נשמח לשמוע ולתקן: <a href="tel:0554319706">055-4319706</a>.</p><form method="dialog"><button class="btn dark">סגירה</button></form></dialog>
+<dialog id="prv"><h2>פרטיות</h2><p>האתר לא אוסף פרטים אישיים ולא משתמש בעוגיות מעקב. פנייה אלינו נעשית בטלפון או בוואטסאפ, ישירות מהמכשיר שלכם.</p><form method="dialog"><button class="btn dark">סגירה</button></form></dialog>
+
+<script>
+const WA='972554319706', IMG='https://img.yad2.co.il/Pic/';
+// token|יצרן|דגם|גרסה|שנה|מחיר|ק"מ|יד|צבע|מנוע|גיר|בעלות|טסט|מושבים|כ"ס|נפח|מרכב|הנעה|תיקיית תמונות|תמונות|תגיות
+const RAW=`mp26lp4r|מרצדס-בנץ|GLC קופה |AMG Plus GLC 300 פלאג-אין אוט׳ קופה 4 דל 2.0 (333 כ״ס)|2026|0|0|0|לבן שנהב|פלאג-אין בנזין|אוטומטי|פרטית|2027-09|5|333|1991|קופה|4X4|202609/27/1_3/o|10583_20260927212842,10395_20260927212841,10544_20260927212841,10310_20260927212842,10485_20260927212842|היברידי,בקרת שמירת מרחק,בקרת שיוט אדפטיבית
+41720a7n|ניסאן|אקס טרייל|Acenta אוט׳ דיזל 7 מק 1.6 (130 כ״ס)|2019|64000|165000|2|אפור מטאלי|דיזל|אוטומטי|פרטית|2028-01|7|130|1598|פנאי-שטח|4X2|202611/16/1_3/o|y2_9pa_010169_20261116224917,10616_20261116224818,10664_20261116224818,10230_20261116224818,10834_20261116224819|גלגלי מגנזיום,חסכוני,בקרת שמירת מרחק
+2i1hb972|שברולט|ספארק|Premier אוט׳ 1.4 (98 כ״ס)|2019|45000|69000|3|לבן שנהב|בנזין|אוטומטי|פרטית|2027-06|5|98|1399|האצ'בק|4X2|202603/27/1_8/o|10404_20260327225116,10326_20260327224237,10164_20260327224236,10077_20260327224239,10950_20260327224352|תא מטען גדול,גלגלי מגנזיום,בקרת שמירת מרחק
+97iih9ce|ב מ וו|M3|Carbon Edition אוט׳ 5 מק 3.0 (530 כ״ס)|2026|0|4|0|פלטינה|בנזין|אוטומטי|||5|530|2993|סדאן|4X4|202612/12/1_8/o|10417_20261212155423,10191_20261212155423,10566_20261212155423,10718_20261212155434,10211_20261212155431|בקרת שמירת מרחק,בקרת שיוט אדפטיבית
+i4jbmlpv|רנו|מגאן|Intense אוט׳ דיזל 1.5 (110 כ״ס)|2019|30000|195000|4|שחור מטאלי|דיזל|אוטומטי|פרטית|2028-01|5|110|1461|סדאן|4X2|202509/05/1_8/o|10815_20250905163725,10629_20250905163726,10168_20250905163727,10054_20250905163727,10738_20250905163727|חסכוני,גלגלי מגנזיום
+swf54ljp|ב מ וו|X1|Business 18i אוט׳ 1.5 (140 כ״ס)|2020|95000|110000|3|לבן שנהב|בנזין|אוטומטי|פרטית|2028-01|5|140|1499|פנאי-שטח|4X2|202605/11/1_3/o|10982_20260511181931,10437_20260511181923,10944_20260511181928,10843_20260511181923,10308_20260511181927|
+4ldqg9e7|ב מ וו|M5|Superior פלאג-אין אוט׳ 4.4 (585 כ״ס)|2026|0|15000|1|ירוק בהיר|פלאג-אין בנזין|אוטומטי|פרטית|2027-02|5|585|4395|סדאן|4X4|202609/29/1_8/o|y2_11pa_010909_20260929162339,y2_11pa_010388_20260929160521,202608/20/1_8/o/y2_1pa_010526_20260820194514,202608/20/1_8/o/y2_1pa_010695_20260820194514,y2_11pa_010355_20260929160521|
+8x40spwo|ב מ וו|סדרה 3|Exclusive 330e פלאג-אין אוט׳ 4 דל 2.0 (252 כ״ס)|2017|87000|110000|3|לבן שנהב|פלאג-אין בנזין|אוטומטי|פרטית|2027-04|5|252|1998|סדאן|4X2|202505/16/1_8/o|10155_20250516172958,10764_20250516172832,10761_20250516172838,10857_20250516172952,10924_20250516173004|
+7s8y1dnr|מרצדס-בנץ|GLC קופה |AMG Plus GLC 300 אוט׳ 2.0 (255 כ״ס)|2026|0|0|0|אפור מטאלי|בנזין|אוטומטי|פרטית||5|255|1999|פנאי-שטח|4X4|202609/27/1_3/o|10952_20260927214235,10835_20260927214232,10826_20260927214234,10980_20260927214234,10025_20260927214234|
+ar67qhkz|איסוזו|די-מקס|4X2 LS אוט׳ 3.0 (163 כ״ס)|2010|35000|290000|2|לבן שנהב|דיזל|אוטומטי|פרטית|2026-01|5|163|2999|דאבל קבינה|4X2|202502/09/1_2/o|10348_20250209151814,10185_20250209151820,10051_20250209151826,10041_20250209151832,10047_20250209151838|
+2ngnw3bo|לנד רובר|ריינג' רובר איווק|HSE אוט׳ בנזין 2.0 (241 כ״ס)|2017|88000|107000|3|לבן שנהב|בנזין|אוטומטי|פרטית|2027-06|5|241|1999|פנאי-שטח|4X4|202506/02/1_3/o|10828_20250602002419,10725_20250602002422,10490_20250602002424,10864_20250602002430,10787_20250602002432|
+f90plbrj|סקודה|קאמיק|Style אוט׳ 1.0 (110 כ״ס)|2022|82000|56000|2|שחור מטאלי|בנזין|אוטומטי|פרטית|2026-09|5|110|999|פנאי-שטח|4X2|202606/01/1_3/o|10965_20260601231747,10970_20260601231626,10342_20260601231720,10244_20260601231807,10331_20260601231808|
+cw0kliqx|טויוטה|RAV4|E-Motion Sky היברידי אוט׳ 2.5 (178 כ״ס) [2019-2027]|2025|220000|40000|1|לבן שנהב|היברידי בנזין|אוטומטי|פרטית|2027-02|5|178|2487|פנאי-שטח|4X2|202612/13/1_3/o|10418_20261213130442,10432_20261213130442,10603_20261213130442,10531_20261213130443,10094_20261213130443|
+muz7dym4|סיטרואן|ברלינגו |Shine אוט׳ קומבי 5 מק 6 דל 1.5 (130 כ״ס)|2020|55000|150000|1|לבן שנהב|דיזל|אוטומטי|החכר (ליסינג)|2027-10|5|130|1499|קומבי|4X2|202506/04/1_2/o|10171_20250604232342,10165_20250604232325,10666_20250604232328,10882_20250604232331,10503_20250604232333|`;
+const HAND=['','ראשונה','שנייה','שלישית','רביעית','חמישית'];
+const CARS=RAW.split('\n').map((l,i)=>{const p=l.split('|');return{i,id:p[0],mk:p[1],md:p[2],sub:p[3],yr:+p[4],price:+p[5],km:+p[6],hand:+p[7],color:p[8],eng:p[9],gear:p[10],own:p[11],test:p[12],seats:p[13],hp:p[14],vol:p[15],body:p[16],drive:p[17],imgs:p[19].split(',').map(f=>IMG+(f.includes('/')?f:p[18]+'/'+(f.startsWith('y2_')?f:'y2_1pa_0'+f))+'.jpeg'),tags:p[20]?p[20].split(','):[]}});
+const $=s=>document.querySelector(s), nis=n=>n?n.toLocaleString('he-IL')+' ₪':'מחיר בטלפון', esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const name=c=>c.mk+' '+c.md;
+const waUrl=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waUrl(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+$('#yr').textContent=new Date().getFullYear();
+$('#sCount').textContent=CARS.length;
+const ps=CARS.map(c=>c.price).filter(Boolean);
+$('#sRange').textContent=Math.round(Math.min(...ps)/1000)+'–'+Math.round(Math.max(...ps)/1000)+' אלף ₪';
+[...new Set(CARS.map(c=>c.mk))].sort((a,b)=>a.localeCompare(b,'he')).forEach(m=>$('#fm').add(new Option(m,m)));
+
+function draw(){
+ const q=$('#q').value.trim().toLowerCase(), m=$('#fm').value, p=+$('#fp').value, s=$('#fs').value;
+ let L=CARS.filter(c=>(!m||c.mk===m)&&(!p||(c.price&&c.price<=p))&&(!q||(name(c)+' '+c.sub+' '+c.yr+' '+c.eng+' '+c.body).toLowerCase().includes(q)));
+ const S={pa:(a,b)=>(a.price||9e9)-(b.price||9e9),pd:(a,b)=>b.price-a.price,y:(a,b)=>b.yr-a.yr,k:(a,b)=>a.km-b.km}[s]; if(S)L=[...L].sort(S);
+ $('#grid').innerHTML=L.length?L.map(c=>`<a class="card" href="#car-${c.id}"><div class="ph"><img loading="lazy" src="${c.imgs[0]}" alt="${esc(name(c))} ${c.yr}, ${esc(c.color)}"><span class="tag">${c.yr}</span></div><div class="cb"><h3>${esc(name(c))}</h3><div class="sm">${esc(c.sub)}</div><div class="chips"><span class="chip">${c.km.toLocaleString('he-IL')} ק״מ</span><span class="chip">${c.hand?"יד "+(HAND[c.hand]||c.hand):"חדש"}</span><span class="chip">${esc(c.eng)}</span></div><div class="price"><span>${nis(c.price)}</span><em>לפרטים ←</em></div></div></a>`).join(''):'<p class="none">לא נמצאו רכבים. נסו חיפוש אחר, או התקשרו – ייתכן שיש לנו בדיוק מה שאתם מחפשים.</p>';
+}
+['q','fm','fp','fs'].forEach(id=>$('#'+id).addEventListener('input',draw));
+
+function pmt(P,D,M){const L=Math.max(0,P-D),r=.08/12;return L?L*r/(1-Math.pow(1+r,-M)):0}
+function calc(){$('#cR').textContent=(n=>n.toLocaleString('he-IL')+' ₪')(Math.round(pmt(+$('#cP').value||0,+$('#cD').value||0,+$('#cM').value)))+' לחודש'}
+['cP','cD','cM'].forEach(id=>$('#'+id).addEventListener('input',calc));
+
+function show(c){
+ const sp=[['שנה',c.yr],['קילומטראז׳',c.km.toLocaleString('he-IL')+' ק״מ'],['יד',c.hand?(HAND[c.hand]||c.hand):'חדש – הרוכש יירשם יד ראשונה'],['בעלות קודמת',c.own],['מנוע',c.eng],['נפח מנוע',c.vol?(+c.vol).toLocaleString('he-IL')+' סמ״ק':''],['כוח סוס',c.hp],['תיבת הילוכים',c.gear],['הנעה',c.drive],['מרכב',c.body],['מושבים',c.seats],['צבע',c.color],['טסט עד',c.test?c.test.slice(5)+'/'+c.test.slice(0,4):'']].filter(x=>x[1]);
+ const msg=`היי, ראיתי באתר את ${name(c)} ${c.yr}`+(c.price?` במחיר ${nis(c.price)}`:'')+` ואשמח לפרטים`;
+ $('#dbody').innerHTML=`<div><div class="main"><img id="big" src="${c.imgs[0]}" alt="${esc(name(c))} ${c.yr}"></div><div class="th">${c.imgs.map((u,i)=>`<button data-u="${u}" aria-label="תמונה ${i+1}" aria-current="${!i}"><img loading="lazy" src="${u}" alt=""></button>`).join('')}</div></div>
+ <div class="dp"><h1>${esc(name(c))} ${c.yr}</h1><div class="sm" style="color:var(--mut)">${esc(c.sub)}</div><div class="big">${nis(c.price)}</div><div class="note" style="margin:0">${c.price?`החל מ-${nis(Math.round(pmt(c.price,c.price*.25,60)))} לחודש* · `:""}מימון וטרייד אין</div>
+ <div class="chips" style="margin-top:12px">${c.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div>
+ <div class="specs">${sp.map(x=>`<div><span>${x[0]}</span><b>${esc(x[1])}</b></div>`).join('')}</div>
+ <div class="cta"><a class="btn wa" target="_blank" rel="noopener" href="${waUrl(msg)}">💬 וואטסאפ על הרכב</a><a class="btn gold" href="tel:0554319706">📞 התקשרו</a></div>
+ <p class="note">* חישוב להמחשה בלבד: מקדמה 25%, 60 תשלומים, ריבית שנתית 8%. המחיר והפרטים כפי שפורסמו; מומלץ לוודא מול המגרש.</p></div>`;
+ $('#dbody').querySelectorAll('.th button').forEach(b=>b.onclick=()=>{$('#big').src=b.dataset.u;$('#dbody').querySelectorAll('.th button').forEach(x=>x.setAttribute('aria-current',x===b))});
+ document.title=name(c)+' '+c.yr+' | אוטו סיקו';
+}
+const HOME_TITLE=document.title; let lastY=0;
+function route(){
+ const m=location.hash.match(/^#car-(.+)$/), c=m&&CARS.find(x=>x.id===m[1]);
+ if(c){lastY=document.body.classList.contains('d')?lastY:scrollY;show(c);document.body.classList.add('d');scrollTo(0,0)}
+ else if(document.body.classList.contains('d')){document.body.classList.remove('d');document.title=HOME_TITLE;if(!location.hash||location.hash==='#stock')scrollTo(0,lastY)}
+}
+addEventListener('hashchange',route);
+$('#back').onclick=()=>{location.hash='stock'};
+$('#accBtn').onclick=()=>$('#acc').showModal(); $('#prvBtn').onclick=()=>$('#prv').showModal();
+draw();calc();route();
+</script>
+</body>
+</html>

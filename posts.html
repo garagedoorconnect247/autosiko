@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>פוסטים לדוגמה לפייסבוק | אוטו סיקו</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#05080f;--gold:#0284c7;--bg:#eef3f8;--mut:#5b6677;--line:#dde4ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans Hebrew',Arial,sans-serif;background:var(--bg);color:#1b1d21;line-height:1.55}
+header{background:var(--ink);color:#fff;padding:26px 18px;text-align:center}
+header h1{margin:0 0 6px;font-size:1.7rem;font-weight:900}
+header h1 span{color:var(--gold)}
+header p{margin:0 auto;max-width:560px;color:#cfd1d5}
+header a{display:inline-block;margin-top:14px;background:var(--gold);color:#fff;font-weight:700;text-decoration:none;padding:9px 18px;border-radius:10px}
+main{max-width:520px;margin:0 auto;padding:22px 14px 50px}
+.day{font-weight:700;color:var(--mut);margin:22px 4px 8px;font-size:.92rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(18,20,23,.07)}
+.top{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.av{width:42px;height:42px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.1rem}
+.top b{display:block;line-height:1.2}
+.top small{color:var(--mut)}
+.txt{padding:0 14px 12px;white-space:pre-line}
+.post img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#e4e1dc}
+.acts{display:flex;justify-content:space-around;padding:10px;border-top:1px solid var(--line);color:var(--mut);font-weight:500;font-size:.92rem}
+footer{text-align:center;color:var(--mut);font-size:.88rem;padding:0 18px 40px}
+</style>
+</head>
+<body>
+<header>
+ <h1>שבוע של פוסטים <span>לדוגמה</span></h1>
+ <p>כך ייראה עמוד הפייסבוק של אוטו סיקו: פוסט כל יום, עם רכב אמיתי מהמגרש.</p>
+ <a href="/">← לאתר</a>
+</header>
+<main id="feed"></main>
+<footer>הפוסטים הם דוגמה בלבד ולא פורסמו. המחירים והפרטים לפי המודעות ביד2.</footer>
+<script>
+const IMG='https://img.yad2.co.il/Pic/';
+const POSTS=[
+{id:"p1",day:"יום ראשון",img:"202609/29/1_8/o/y2_11pa_010909_20260929162339",alt:"ב.מ.וו M5 2026 ירוקה",
+ txt:`🔥 ב.מ.וו M5 – דגם 2026
+
+פלאג-אין · 585 כ״ס · 4X4
+צבע מקורי מיוחד. אחריות יבואן.
+
+💰 מחיר בטלפון · מימון וטרייד אין
+📍 ראשון לציון
+📞 055-4319706`},
+{id:"p2",day:"יום שני",img:"202612/13/1_3/o/y2_1pa_010418_20261213130442",alt:"טויוטה RAV4 היברידי 2025 לבן",
+ txt:`טויוטה RAV4 היברידי 2025 ⭐
+
+יד ראשונה פרטית · 40,000 ק״מ · גג שמש
+שנה אחריות על שלדה, מנוע וגיר.
+
+💰 220,000 ₪ · אספקה מיידית
+📞 055-4319706`},
+{id:"p3",day:"יום שלישי",img:"202609/27/1_3/o/y2_1pa_010583_20260927212842",alt:"מרצדס GLC 300e קופה 2026 לבן",
+ txt:`חדש לגמרי – 0 ק״מ ✨
+
+מרצדס GLC 300e קופה AMG, דגם 2026
+הרוכש יירשם יד ראשונה. אחריות יבואן 3 שנים.
+
+💰 מחיר בטלפון · אפשרויות מימון
+📍 ראשון לציון · 📞 055-4319706`},
+{id:"p4",day:"יום רביעי",img:"202611/16/1_3/o/y2_9pa_010169_20261116224917",alt:"ניסאן אקס טרייל 2019 אפור",
+ txt:`7 מקומות למשפחה 👨‍👩‍👧‍👦
+
+ניסאן אקס טרייל 2019, דיזל אוטומט
+יד שנייה פרטית · טסט עד 01/2028
+שנה אחריות על שלדה, מנוע וגיר.
+
+💰 64,000 ₪ · אפשרויות מימון
+📞 055-4319706`},
+{id:"p5",day:"יום חמישי",img:"202606/01/1_3/o/y2_1pa_010965_20260601231747",alt:"סקודה קאמיק 2022 שחורה",
+ txt:`סקודה קאמיק Style 2022 🚗
+
+יד שנייה פרטית · 56,000 ק״מ
+שנה אחריות על שלדה, מנוע וגיר.
+
+💰 82,000 ₪
+
+אוטו סיקו – מרכב ראשון ועד M5 חדש.
+סופ״ש נעים 🙂
+📞 055-4319706`}
+];
+document.getElementById('feed').innerHTML=POSTS.map(p=>`<div class="day">${p.day}</div><article class="post" id="${p.id}"><div class="top"><div class="av">S</div><div><b>אוטו סיקו</b><small>${p.day} · 🌐</small></div></div><div class="txt"></div><img loading="lazy" src="${IMG+p.img}.jpeg" alt="${p.alt}"><div class="acts"><span>👍 לייק</span><span>💬 תגובה</span><span>↗ שיתוף</span></div></article>`).join('');
+POSTS.forEach(p=>document.querySelector('#'+p.id+' .txt').textContent=p.txt);
+</script>
+</body>
+</html>
